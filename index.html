@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMZ Motoboy Express</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        font-family: 'Roboto', sans-serif;
+        background-color: #f5f5f5;
+        color: #333;
+    }
+    header {
+        background-color: #0056b3;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+        position: relative;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 2rem;
+    }
+    nav {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 10px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+        padding: 50px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    .hero {
+        background-color: #007bff;
+        color: white;
+        text-align: center;
+        padding: 60px 20px;
+        border-radius: 10px;
+        margin-bottom: 40px;
+    }
+    .hero h2 { font-size: 2rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.2rem; }
+    .services { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .service-card {
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 20px;
+        flex: 1 1 300px;
+        text-align: center;
+    }
+    .contact { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .contact-info, .contact-form {
+        background-color: white;
+        border-radius: 10px;
+        padding: 20px;
+        flex: 1 1 400px;
+    }
+    .contact-info a { display: block; color: #007bff; text-decoration: none; margin-bottom: 10px; }
+    .contact-info a:hover { text-decoration: underline; }
+    input, textarea { width: 100%; padding: 10px; margin-bottom: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    button { padding: 10px 20px; background-color: #0056b3; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background-color: #004080; }
+    footer { text-align: center; padding: 20px; background-color: #0056b3; color: white; }
+    .floating-buttons {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        z-index: 1000;
+    }
+    .floating-buttons a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        color: white;
+        font-size: 24px;
+        text-decoration: none;
+    }
+    .whatsapp { background-color: #25D366; }
+    .instagram { background-color: #E1306C; }
+    iframe { border-radius: 10px; border: 0; }
+    @media(max-width: 768px) {
+        .services, .contact { flex-direction: column; }
+        .contact-info, .contact-form { flex: 1 1 100%; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>AMZ Motoboy Express</h1>
+    <nav>
+        <a href="#services">Serviços</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contato</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Entregas rápidas e seguras de documentos</h2>
+    <p>Atendemos toda a cidade com agilidade e confiança. Entre em contato agora!</p>
+    <a href="https://wa.me/5592981163198" target="_blank"><button>Fale conosco no WhatsApp</button></a>
+</section>
+
+<section id="services">
+    <h2 style="text-align:center;">Nossos Serviços</h2>
+    <div class="services">
+        <div class="service-card"><h3>Entrega de Documentos</h3><p>Serviço rápido para entregas de contratos, certificados e outros documentos importantes.</p></div>
+        <div class="service-card"><h3>Entrega Express</h3><p>Para quem precisa de rapidez máxima, garantimos a entrega no mesmo dia.</p></div>
+        <div class="service-card"><h3>Coleta e Entrega</h3><p>Buscamos seus documentos no local e entregamos no destino com segurança.</p></div>
+    </div>
+</section>
+
+<section id="about">
+    <h2 style="text-align:center;">Sobre Nós</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">A AMZ Motoboy Express é uma empresa especializada em entregas de documentos e pequenos pacotes. Nossa missão é oferecer rapidez, segurança e confiança para todos os nossos clientes. Temos equipe treinada e veículos próprios para atender com agilidade.</p>
+</section>
+
+<section id="contact">
+    <h2 style="text-align:center;">Contato</h2>
+    <div class="contact">
+        <div class="contact-info">
+            <h3>Redes Sociais & Localização</h3>
+            <a href="https://www.instagram.com/amzmotoboyexpress" target="_blank">Instagram</a>
+            <a href="https://wa.me/5592981163198" target="_blank">WhatsApp: +55 92 98116-3198</a>
+            <p>Nosso Local:</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d63744.21084811686!2d-59.9393463!3d-3.0911507!3m2!1i1024!2i768!4f13.1!2m1!1samz%20motoboy%20express!5e0!3m2!1spt-PT!2sbr!4v1756939980564!5m2!1spt-PT!2sbr" width="100%" height="400" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <div class="contact-form">
+            <h3>Envie uma Mensagem</h3>
+            <form id="contactForm">
+                <input type="text" id="nome" placeholder="Seu Nome" required>
+                <input type="email" id="email" placeholder="Seu Email" required>
+                <textarea id="mensagem" rows="5" placeholder="Sua Mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <p id="formStatus" style="color:green;"></p>
+        </div>
+    </div>
+</section>
+
+<div class="floating-buttons">
+    <a href="https://wa.me/5592981163198" target="_blank" class="whatsapp">💬</a>
+    <a href="https://www.instagram.com/amzmotoboyexpress" target="_blank" class="instagram">📸</a>
+</div>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    let nome = document.getElementById('nome').value;
+    let email = document.getElementById('email').value;
+    let mensagem = document.getElementById('mensagem').value;
+
+    // Aqui você pode enviar os dados para um backend real
+    // Por enquanto apenas mostra mensagem de sucesso
+    document.getElementById('formStatus').textContent = "Mensagem enviada com sucesso!";
+    document.getElementById('contactForm').reset();
+});
+</script>
+
+</body>
+</html>
+</section> <!-- fim da seção de contato -->
+
+<!-- INÍCIO DA SEÇÃO DE FEEDBACK -->
+<section id="feedback">
+    <h2 style="text-align:center;">Feedback & Sugestões</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Queremos sempre melhorar nosso serviço! Deixe seu feedback, sugestões ou comentários sobre como podemos atender você melhor.
+    </p>
+    <div class="contact-form" style="max-width:600px; margin:auto;">
+        <form id="feedbackForm">
+            <input type="text" id="nomeFeedback" placeholder="Seu Nome" required>
+            <input type="email" id="emailFeedback" placeholder="Seu Email" required>
+            <textarea id="mensagemFeedback" rows="5" placeholder="Seu Feedback ou Sugestão" required></textarea>
+            <button type="submit">Enviar Feedback</button>
+        </form>
+        <p id="feedbackStatus" style="color:green;"></p>
+    </div>
+</section>
+<!-- FIM DA SEÇÃO DE FEEDBACK -->
+
+<footer>&copy; 2025 AMZ Motoboy Express - Todos os direitos reservados</footer>
